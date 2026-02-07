@@ -1,0 +1,29 @@
+[
+
+  {
+    "id": 1,
+    "name": "Smart Phone",
+    "price": 300,
+    "image": "node.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Laptop",
+    "price": 800,
+    "image": "weather.jpg"
+  },
+
+    {
+    "id": 3,
+    "name": "Laptop",
+    "price": 800,
+    "image": "laptop.jpg"
+  },
+
+      {
+    "id": 4,
+    "name": "Laptop",
+    "price": 800,
+    "image": "node"
+  }
+]
